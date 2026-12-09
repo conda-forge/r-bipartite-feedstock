@@ -1,15 +1,15 @@
-{% set version = "2.24" %}
+{% set version = "3.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-bipartite
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/bipartite_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/bipartite/bipartite_{{ version }}.tar.gz
-  sha256: 40d2b78b60cec68e81fd154bf3b38197071197ea84501b2c1c8e00089f144cb1
+  sha256: b6d44922c8e81f662d715aae6e17aec442e0eedbc1a486999bd85b58df738c52
 
 build:
   number: 0
